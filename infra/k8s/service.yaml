@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: strategic-mendel-4a78212263-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: strategic-mendel-4a78212263
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
